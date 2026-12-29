@@ -1,14 +1,13 @@
-# OS files
-Thumbs.db
-Desktop.ini
-.DS_Store
-
-# IDE / Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Python cache
+# Python environment
+.venv/
+venv/
 __pycache__/
 *.py[cod]
+
+# Generated dataset artifacts
+data/processed/
+data/evaluation/source_index.csv
+
+# Local environment files
+.DS_Store
+.env

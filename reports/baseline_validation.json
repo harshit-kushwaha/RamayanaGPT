@@ -1,0 +1,19 @@
+{
+  "experiment": "sarga-document-baseline",
+  "source_shlokas": 23291,
+  "sarga_source_files": 648,
+  "unique_sargas": 648,
+  "processed_shlokas": 23291,
+  "markdown_documents": 648,
+  "metadata_files": 648,
+  "missing_shlokas": 0,
+  "extra_shlokas": 0,
+  "duplicate_master_ids": 0,
+  "duplicate_source_ids": 0,
+  "field_mismatches": 0,
+  "content_mismatches": 0,
+  "metadata_errors": 0,
+  "errors": [],
+  "status": "PASS",
+  "source_commit": "e5a7d7cebdd18bd5fa51d0ae76c5a5f7083ae9a4"
+}

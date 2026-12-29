@@ -1,0 +1,17 @@
+experiment:
+  name: sarga-document-baseline
+
+dataset:
+  master_file: data/Valmiki_Ramayan_Shlokas.json
+  sarga_directory: data/sargas
+  commit: e5a7d7cebdd18bd5fa51d0ae76c5a5f7083ae9a4
+
+preprocessing:
+  grouping: sarga
+  format: markdown
+  include_metadata: true
+  include_comments: true
+
+output:
+  directory: data/processed/baseline
+  validation_report: reports/baseline_validation.json
