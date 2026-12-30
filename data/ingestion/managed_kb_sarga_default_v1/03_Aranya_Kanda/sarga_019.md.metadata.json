@@ -1,0 +1,28 @@
+{
+  "metadataAttributes": {
+    "kanda": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "Aranya Kanda"
+      }
+    },
+    "sarga": {
+      "value": {
+        "type": "NUMBER",
+        "numberValue": 19
+      }
+    },
+    "shloka_count": {
+      "value": {
+        "type": "NUMBER",
+        "numberValue": 26
+      }
+    },
+    "source_file": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "03_Aranya_Kanda/sarga_019.json"
+      }
+    }
+  }
+}

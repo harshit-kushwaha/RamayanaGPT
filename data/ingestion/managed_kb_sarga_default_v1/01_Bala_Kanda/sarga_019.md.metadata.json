@@ -1,0 +1,28 @@
+{
+  "metadataAttributes": {
+    "kanda": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "Bala Kanda"
+      }
+    },
+    "sarga": {
+      "value": {
+        "type": "NUMBER",
+        "numberValue": 19
+      }
+    },
+    "shloka_count": {
+      "value": {
+        "type": "NUMBER",
+        "numberValue": 21
+      }
+    },
+    "source_file": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "01_Bala_Kanda/sarga_019.json"
+      }
+    }
+  }
+}

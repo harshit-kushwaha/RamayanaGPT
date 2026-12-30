@@ -1,0 +1,28 @@
+{
+  "metadataAttributes": {
+    "kanda": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "Kishkindha Kanda"
+      }
+    },
+    "sarga": {
+      "value": {
+        "type": "NUMBER",
+        "numberValue": 28
+      }
+    },
+    "shloka_count": {
+      "value": {
+        "type": "NUMBER",
+        "numberValue": 66
+      }
+    },
+    "source_file": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "04_Kishkindha_Kanda/sarga_028.json"
+      }
+    }
+  }
+}

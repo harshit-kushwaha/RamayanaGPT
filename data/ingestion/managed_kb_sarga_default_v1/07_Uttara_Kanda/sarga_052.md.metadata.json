@@ -1,0 +1,28 @@
+{
+  "metadataAttributes": {
+    "kanda": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "Uttara Kanda"
+      }
+    },
+    "sarga": {
+      "value": {
+        "type": "NUMBER",
+        "numberValue": 52
+      }
+    },
+    "shloka_count": {
+      "value": {
+        "type": "NUMBER",
+        "numberValue": 19
+      }
+    },
+    "source_file": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "07_Uttara_Kanda/sarga_052.json"
+      }
+    }
+  }
+}
